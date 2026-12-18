@@ -1,0 +1,19 @@
+# 15D Wings™ Broker School
+
+> Public educational resources for private aviation charter professionals.
+
+## Main resources
+- [Home](https://school.15dwings.com.ng/): Overview of the public learning destination.
+- [Curriculum](https://school.15dwings.com.ng/school/): Six learning pathways.
+- [Broker Help Centre](https://school.15dwings.com.ng/help/): Public help articles for account and platform topics.
+
+## Learning pathways
+- [Foundations](https://school.15dwings.com.ng/school/foundations/): Charter model, participants and broker responsibilities.
+- [Commercial Intelligence](https://school.15dwings.com.ng/school/commercial-intelligence/): Aircraft suitability and quote literacy.
+- [Financial Integrity](https://school.15dwings.com.ng/school/financial-integrity/): Payment evidence and AML awareness.
+- [Mission Management](https://school.15dwings.com.ng/school/mission-management/): Charter lifecycle and coordination.
+- [Ground Intelligence](https://school.15dwings.com.ng/school/ground-intelligence/): Passenger readiness and ground services.
+- [Platform Mastery](https://school.15dwings.com.ng/school/platform-mastery/): Public-facing broker workflow principles.
+
+## Content scope
+These materials are general education, not legal, financial, compliance or operational flight advice. Operational control remains with the authorised aircraft operator. Public materials intentionally exclude confidential platform procedures, private records, internal risk thresholds and personal data.
