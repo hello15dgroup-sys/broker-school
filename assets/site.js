@@ -1,0 +1,2 @@
+const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.site-header nav');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});}
+const search=document.querySelector('[data-help-search]');if(search){const items=[...document.querySelectorAll('[data-help-item]')];search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();items.forEach(item=>{item.hidden=!item.textContent.toLowerCase().includes(q);});});}
