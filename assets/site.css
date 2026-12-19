@@ -85,3 +85,85 @@ h1,h2,h3,.wordmark{font-family:'Syncopate',sans-serif;font-weight:400;text-trans
 @media(max-width:700px){.lesson-start,.visual-journey,.school-intro-visual{grid-template-columns:1fr;gap:20px}.lesson-start{padding:14px}.lesson-lead-image img{height:190px}.parallax-slide{min-height:360px;margin:36px 0}.parallax-slide:before{background-attachment:scroll}.parallax-copy{width:calc(100% - 36px);padding:55px 0}.people-grid,.app-map{grid-template-columns:1fr}.hero-photo-panel{height:230px}.prose p,.prose li{font-size:14px}.learning-links .button{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bubble-field i{animation:none;opacity:.18}.parallax-slide:before{background-attachment:scroll}.parallax-slide{background-attachment:scroll}*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .reveal-on-scroll{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal-on-scroll.is-visible{opacity:1;transform:none}
+
+
+/* iOS Safari: safe-area, stable viewport sizing and touch-first controls. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior-x: none;
+  scroll-padding-top: calc(82px + env(safe-area-inset-top));
+}
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.site-header {
+  padding-top: calc(14px + env(safe-area-inset-top));
+}
+a, button, summary {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+button, .button, .site-nav a {
+  min-height: 44px;
+}
+@media (max-width: 860px) {
+  .site-nav {
+    top: calc(69px + env(safe-area-inset-top));
+    max-height: calc(100dvh - 69px - env(safe-area-inset-top));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+@media (max-width: 700px) {
+  .site-header {
+    padding-top: calc(10px + env(safe-area-inset-top));
+  }
+  .parallax-slide:before {
+    background-attachment: scroll !important;
+    transform: none;
+  }
+  .bubble-field i {
+    animation: none;
+    opacity: .12;
+  }
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .hero-photo-panel {
+    height: clamp(190px, 58vw, 250px);
+  }
+  .visual-journey,
+  .school-intro-visual {
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+  .site-footer {
+    padding-bottom: calc(22px + env(safe-area-inset-bottom));
+  }
+}
+@supports (-webkit-touch-callout: none) {
+  html, body {
+    -webkit-overflow-scrolling: touch;
+  }
+  .parallax-slide:before {
+    background-attachment: scroll !important;
+    transform: none;
+    will-change: auto;
+  }
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bubble-field i {
+    animation: none !important;
+  }
+}
