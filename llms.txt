@@ -1,19 +1,31 @@
 # 15D Wings™ Broker School
 
-> Public educational resources for private aviation charter professionals.
+> Public education for private aviation charter sales, professional broker practice, licensed-operator relationships and mission coordination.
 
-## Main resources
-- [Home](https://school.15dwings.com.ng/): Overview of the public learning destination.
-- [Curriculum](https://school.15dwings.com.ng/school/): Six learning pathways.
-- [Broker Help Centre](https://school.15dwings.com.ng/help/): Public help articles for account and platform topics.
+## Official applications
+- [15D Wings™ for Brokers](https://broker.15dwings.com.ng/): Broker identity verification, CRM, mission retrieval, proposals, mail, finance and mission-integrity tools.
+- [Airline onboarding](https://airlines.15dwings.com.ng/): Official onboarding route for a licensed operator introduced by a broker.
+- [Operator dashboard](https://operator.15dwings.com.ng/): Main workspace for onboarded operators to manage fleet, documents, crew, missions, inventory and financial workflows.
+- [15D Wings™ Help Centre](https://help.15dwings.com.ng/): Client-facing booking and mission guidance.
 
-## Learning pathways
-- [Foundations](https://school.15dwings.com.ng/school/foundations/): Charter model, participants and broker responsibilities.
-- [Commercial Intelligence](https://school.15dwings.com.ng/school/commercial-intelligence/): Aircraft suitability and quote literacy.
-- [Financial Integrity](https://school.15dwings.com.ng/school/financial-integrity/): Payment evidence and AML awareness.
-- [Mission Management](https://school.15dwings.com.ng/school/mission-management/): Charter lifecycle and coordination.
-- [Ground Intelligence](https://school.15dwings.com.ng/school/ground-intelligence/): Passenger readiness and ground services.
-- [Platform Mastery](https://school.15dwings.com.ng/school/platform-mastery/): Public-facing broker workflow principles.
+## Curriculum
+- [FOUNDATIONS](https://school.15dwings.com.ng/school/foundations/): Learn the charter broker's role, operator boundaries and how to enter airline charter sales professionally.
+- [AIRLINE RELATIONSHIPS](https://school.15dwings.com.ng/school/airline-partnerships/): A practical guide to professional airline introductions, charter-sales meetings and licensed operator onboarding.
+- [COMMERCIAL INTELLIGENCE](https://school.15dwings.com.ng/school/commercial-intelligence/): Learn aircraft suitability, estimate ranges, operator quotes, duplicate enquiry prevention and idle aircraft capacity.
+- [FINANCIAL INTEGRITY](https://school.15dwings.com.ng/school/financial-integrity/): Learn broker KYC, principal and passenger roles, AML controls, payment integrity, MCF and refund rules.
+- [MISSION MANAGEMENT](https://school.15dwings.com.ng/school/mission-management/): Learn mission-code workflows, redundancy, mission intelligence, contracts, settlement and day-of-flight coordination.
+- [GROUND INTELLIGENCE](https://school.15dwings.com.ng/school/ground-intelligence/): Understand principal and passenger verification, passenger data protection, departure readiness and arrival coordination.
+- [OPERATOR VALUE](https://school.15dwings.com.ng/school/operator-value/): How licensed operators use the operator dashboard for fleet, maintenance evidence, mission intelligence, empty legs and financial workflows.
+- [PLATFORM MASTERY](https://school.15dwings.com.ng/school/platform-mastery/): Learn how to use broker.15dwings.com.ng, airline onboarding, mission code lookup, CRM, mail, proposals and finance tools.
 
-## Content scope
-These materials are general education, not legal, financial, compliance or operational flight advice. Operational control remains with the authorised aircraft operator. Public materials intentionally exclude confidential platform procedures, private records, internal risk thresholds and personal data.
+## Key public principles
+- Broker verification and licensed-operator onboarding through 15D Wings™ are free.
+- A broker coordinates commercial demand; the licensed operator retains operational control and flight-safety authority.
+- A mission code and the authenticated broker email are used to retrieve broker-authorised mission details.
+- Estimates are planning references. An operator quote is mission-specific and subject to its validity and conditions.
+- Client funds, operator settlement, the Mission Contingency Fund and broker commission are separate financial positions.
+- An unused Mission Contingency Fund is refunded to the verified principal under the published mission policy.
+- Mission Intelligence is decision support and does not replace maintenance control, the pilot-in-command or licensed dispatcher.
+
+## Scope
+These are public educational materials, not legal, financial, compliance or operational flight advice. Public content excludes internal risk thresholds, private records, credentials, confidential activation logic and security procedures.
