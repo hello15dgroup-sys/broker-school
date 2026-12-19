@@ -261,3 +261,15 @@ body{font-family:'Lexend',Arial,sans-serif!important;color:#f8fafc}
 @media(hover:none) and (pointer:coarse){.parallax-slide:before{background-attachment:scroll!important;transform:none}.bubble-field i{animation:none!important}}
 /* Never hide educational content while waiting for an animation or observer. */
 .reveal-on-scroll{opacity:1!important;transform:none!important}
+
+/* Keep the lesson index above the lesson on narrow screens. */
+.beginner-glossary{margin:18px 0 28px;padding:16px 18px;border:1px solid #66527f;border-radius:12px;background:#302b3a;color:#f8fafc}
+.beginner-glossary>summary{cursor:pointer;list-style:none;color:#d4beff;font:400 10px 'Monument Extended',sans-serif;letter-spacing:.08em;line-height:1.7}
+.beginner-glossary>summary::-webkit-details-marker{display:none}
+.beginner-glossary>summary:after{content:' +';color:#fff}
+.beginner-glossary[open]>summary:after{content:' −'}
+.beginner-glossary dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.beginner-glossary dl div{min-width:0;padding:12px;background:#262230;border-radius:8px}
+.beginner-glossary dt{font:400 11px 'Syncopate',sans-serif;color:#fff;text-transform:uppercase;margin-bottom:6px}
+.beginner-glossary dd{margin:0;color:#d0c9d9;font-size:13px;line-height:1.65}
+@media(max-width:700px){.content-layout{display:grid!important;grid-template-columns:minmax(0,1fr);gap:20px}.sidebar{order:-1;display:flex;flex-wrap:wrap}.beginner-glossary dl{grid-template-columns:1fr}.beginner-glossary{padding:14px}}
