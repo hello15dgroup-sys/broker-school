@@ -167,3 +167,97 @@ button, .button, .site-nav a {
     animation: none !important;
   }
 }
+
+
+/* FREE BROKERS visual language + true mobile-first lesson layout */
+:root{
+ --ink:#f8fafc;--muted:#c6c0d2;--blue:#a56bff;--blue-dark:#7c00ff;
+ --navy:#262230;--gold:#d4beff;--paper:#262230;--soft:#302b3a;--line:#494153;
+ --lesson-blue:#7c00ff;--lesson-gold:#d4beff;--lesson-paper:#302b3a;
+}
+html,body{background:#262230!important;color:#f8fafc}
+body{font-family:'Lexend',Arial,sans-serif!important;color:#f8fafc}
+.site-header{background:#262230;border-color:#494153}
+.wordmark{color:#fff}.wordmark small{color:#d4beff}
+.site-nav{color:#eee9f6}.site-nav a:hover,.text-link,.breadcrumb a{color:#c49aff}
+.menu-toggle{background:#302b3a;color:#fff;border-color:#665b73;border-radius:10px;min-width:44px;min-height:44px}
+.nav-cta,.button{background:#7c00ff;border-color:#7c00ff;color:#fff}
+.nav-cta:hover,.button:hover{background:#6500d6;border-color:#6500d6}
+.button.secondary{background:transparent;color:#e8d9ff;border-color:#8b5bd6}
+.hero,.article-hero{background-color:#262230;background-image:radial-gradient(circle at 82% 18%,rgba(124,0,255,.19),transparent 32%),linear-gradient(90deg,rgba(212,190,255,.045) 1px,transparent 1px),linear-gradient(rgba(212,190,255,.045) 1px,transparent 1px);border-color:#494153}
+.hero h1 em,.closing h1 em{color:#c49aff}
+.hero-dek,.article-hero .hero-dek{color:#ded8e8}
+.hero-meta,.breadcrumb{color:#b8aec7}
+.intro,.pathways,.value-section{border-color:#494153}
+.intro p:not(.subtitle),.value-section>p:not(.subtitle),.school-intro-visual p:not(.subtitle){color:#d0c9d9}
+.subtitle,.eyebrow,.section-label,.sidebar h3{color:#c49aff}
+.path-grid{border-color:#494153}
+.path-card,.destination-grid a,.people-grid>div,.app-map>a{background:#302b3a;color:#f8fafc;border-color:#494153}
+.path-card:hover,.destination-grid a:hover{background:#393146;border-color:#9b61ff}
+.path-card p:not(.subtitle),.destination-grid p{color:#d0c9d9}
+.path-card .number{color:#d4beff}
+.path-card>b,.destination-grid span{color:#c49aff}
+.ecosystem-band{background:#1e1a27;color:#fff;border-block:1px solid #494153}
+.ecosystem-band h2{color:#fff}.ecosystem-band .subtitle{color:#d4beff}
+.destination-grid a{background:#302b3a;color:#fff}
+.prose h2,.prose h3{color:#fff}
+.prose p,.prose li{color:#e0dbe7}
+.prose strong{color:#fff}
+.prose a{color:#c49aff}
+.lesson-start,.sample,.next-lesson,.plain-callout,.check-yourself{background:#302b3a;border-color:#51465f;color:#f5f0fb}
+.lesson-lead,.people-grid b,.app-map b,.plain-callout strong{color:#fff}
+.read-time,.lesson-image figcaption,.small-note{color:#c6bdd2}
+.lesson-image{background:#302b3a;border-color:#51465f}
+.lesson-image figcaption{background:#302b3a}
+.sidebar{border-color:#665b73}
+.sidebar a{color:#d5cde0;border-color:#494153}
+.sidebar a:hover{color:#d4beff}
+.parallax-slide{background:#1e1a27}
+.parallax-slide:before{background-image:linear-gradient(90deg,rgba(25,20,34,.94),rgba(25,20,34,.60)),var(--slide-image)}
+.parallax-slide:after{background:radial-gradient(circle at 75% 30%,rgba(124,0,255,.24),transparent 42%)}
+.bubble-field i{border-color:rgba(212,190,255,.45);background:rgba(124,0,255,.13)}
+.site-footer{border-color:#494153}
+.site-footer p,.copyright{color:#bcb3c8}
+.footer-links a{color:#ded7e8}
+.help-search{background:#302b3a;color:#fff;border-color:#665b73}
+@media(max-width:860px){
+ .site-nav{background:#262230;border-color:#494153;box-shadow:0 14px 30px #100b18a8}
+}
+@media(max-width:700px){
+ html,body{width:100%;min-width:320px;overflow-x:hidden}
+ .shell{width:calc(100% - 32px);max-width:100%}
+ .site-header{position:sticky;top:0;z-index:50;padding-left:16px;padding-right:16px}
+ .site-nav{z-index:60;max-height:calc(100svh - 72px - env(safe-area-inset-top));overflow-y:auto}
+ .hero,.article-hero{padding-top:44px;padding-bottom:42px}
+ .hero h1{font-size:clamp(34px,10vw,52px);overflow-wrap:normal;word-break:normal}
+ .article-hero h1{font-size:clamp(30px,8.5vw,44px);overflow-wrap:normal}
+ .hero-dek,.article-hero .hero-dek{font-size:15px;line-height:1.75}
+ .content-layout{display:block;width:calc(100% - 32px);padding-top:26px}
+ .prose{width:100%;min-width:0;overflow:visible}
+ .prose h2{font-size:clamp(18px,5.4vw,22px);line-height:1.45;overflow-wrap:anywhere}
+ .prose h3{font-size:12px;line-height:1.6}
+ .prose p,.prose li{font-size:15px;line-height:1.8;overflow-wrap:anywhere}
+ .lesson-start{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+ .lesson-start>*{min-width:0;width:100%}
+ .lesson-image img{width:100%;height:auto;max-height:none;object-fit:contain}
+ .lesson-lead-image img{height:auto;max-height:260px;object-fit:cover}
+ .parallax-slide{min-height:320px;margin:28px 0}
+ .parallax-copy{width:calc(100% - 36px);padding:42px 0}
+ .parallax-copy h2{font-size:clamp(23px,7vw,34px);overflow-wrap:anywhere}
+ .parallax-copy p:not(.subtitle){font-size:14px}
+ .bubble-field i{animation:none!important;opacity:.18}
+ .sidebar{position:static;order:initial;display:flex;flex-wrap:wrap;gap:6px 12px;padding:0 0 18px;margin-bottom:22px;border-bottom:1px solid #494153}
+ .sidebar h3{width:100%;margin:12px 0 4px}
+ .sidebar a{display:inline-flex;align-items:center;min-height:36px;margin:0;padding:6px 0;border:0;font-size:11px}
+ .path-grid,.destination-grid,.people-grid,.app-map{grid-template-columns:minmax(0,1fr)}
+ .path-card{grid-template-columns:30px minmax(0,1fr) 14px;padding:18px 14px}
+ .path-card h3{font-size:13px;line-height:1.5}
+ .button{width:100%;min-height:48px;white-space:normal;line-height:1.5}
+ .hero-actions,.learning-links{display:flex;flex-direction:column;align-items:stretch}
+ .site-footer{grid-template-columns:1fr;gap:18px}
+ .copyright{grid-column:auto}
+ .reveal-on-scroll{opacity:1!important;transform:none!important}
+}
+@media(hover:none) and (pointer:coarse){.parallax-slide:before{background-attachment:scroll!important;transform:none}.bubble-field i{animation:none!important}}
+/* Never hide educational content while waiting for an animation or observer. */
+.reveal-on-scroll{opacity:1!important;transform:none!important}
